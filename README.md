@@ -19,7 +19,7 @@ Hydrogeologist and data engineer in Denver. I build calibrated groundwater model
 | Visualization | Plotly, Dash, Matplotlib, React, Three.js, QGIS |
 | Domain Tools | Leapfrog, MODFLOW 6, FloPy, FEFLOW, MINEDW, PEST++ |
 
-**bevy-rpg: Tactical CRPG (Rust/Bevy) *(private)*** — An isometric tactical CRPG built on the ORC-licensed d20 ruleset: ~450k lines of Rust, ~9,300 tests, 18k+ commits since July 2025.
+**bevy-rpg: Tactical CRPG (Rust/Bevy) *(private)*** — An isometric tactical CRPG built on the ORC-licensed d20 ruleset
 
 - Rules engine: 130+ ECS systems covering characters, ancestries, classes, feats, spells, conditions, degree-of-success combat, encumbrance, stealth, summoning, rest, and earning income
 - Living world: procedural terrain (Voronoi diagrams, Perlin noise), biomes, settlements, dungeons, and roads; caravans with their own economics, NPC routines and pathfinding, generated quests, and random encounters
