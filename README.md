@@ -15,7 +15,7 @@ Hydrogeologist and data engineer in Denver. I build calibrated groundwater model
 | Data Engineering | ETL pipelines, Data modeling, PostgreSQL, Cloud SQL, DuckDB, DuckLake, FastAPI |
 | Languages | Python, pandas, NumPy, SciPy, GeoPandas, SQL, Rust, C++, Git |
 | Cloud & DevOps | GCP, Cloud Run, Cloud SQL, Cloud Storage, Eventarc, Compute Engine spot fleets, Managed Instance Groups, AWS, Pulumi, Docker, GitHub Actions, Cloud Build, pytest |
-| AI (personal projects) | AI agent orchestration (graph workflows, Paperclip), Gemini vision extraction of images and technical PDFs into structured data, with human-in-the-loop review, Automated technical reporting |
+| AI | AI agent orchestration (graph workflows, Paperclip), Gemini vision extraction of images and technical PDFs into structured data, with human-in-the-loop review, Automated technical reporting |
 | Visualization | Plotly, Dash, Matplotlib, React, Three.js, QGIS |
 | Domain Tools | Leapfrog, MODFLOW 6, FloPy, FEFLOW, MINEDW, PEST++ |
 
