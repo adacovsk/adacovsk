@@ -15,17 +15,22 @@ Hydrogeologist and data engineer in Denver. I build calibrated groundwater model
 | Data Engineering | ETL pipelines, Data modeling, PostgreSQL, Cloud SQL, DuckDB, DuckLake, FastAPI |
 | Languages | Python, pandas, NumPy, SciPy, GeoPandas, SQL, Rust, C++, Git |
 | Cloud & DevOps | GCP, Cloud Run, Cloud SQL, Cloud Storage, Eventarc, Compute Engine spot fleets, Managed Instance Groups, AWS, Pulumi, Docker, GitHub Actions, Cloud Build, pytest |
-| AI | AI agent orchestration (graph workflows, Paperclip), Gemini vision extraction of images and technical PDFs into structured data, with human-in-the-loop review, Automated technical reporting |
+| AI (personal projects) | AI agent orchestration (graph workflows, Paperclip), Gemini vision extraction of images and technical PDFs into structured data, with human-in-the-loop review, Automated technical reporting |
 | Visualization | Plotly, Dash, Matplotlib, React, Three.js, QGIS |
 | Domain Tools | Leapfrog, MODFLOW 6, FloPy, FEFLOW, MINEDW, PEST++ |
 
-**bevy-rpg: Tactical CRPG (Rust/Bevy) *(private)*** — An isometric tactical CRPG built on the ORC-licensed d20 ruleset
+**bevy-rpg: Tactical CRPG (Rust/Bevy) *(private)*** — An isometric tactical CRPG built on the ORC-licensed d20 ruleset: ~450k lines of Rust, ~9,300 tests, 18k+ commits since July 2025.
 
 - Rules engine: 130+ ECS systems covering characters, ancestries, classes, feats, spells, conditions, degree-of-success combat, encumbrance, stealth, summoning, rest, and earning income
 - Living world: procedural terrain (Voronoi diagrams, Perlin noise), biomes, settlements, dungeons, and roads; caravans with their own economics, NPC routines and pathfinding, generated quests, and random encounters
 - Data-driven content: ~300 JSON content files with generated schemas, 40+ validation guards, and hot reload; no content identifiers hardcoded in Rust
 - Pipeline: deterministic asset builds (sprites, atlases, Tiled maps), GPU particle VFX with bevy_hanabi, and performance budgets checked against Chrome traces
 - Agent-run development: a team of AI agents (architect, planner, coordinator, tester) orchestrated through Paperclip, landing changes through a local verification gate with cost-budgeted CI behind it
+
+**Image-to-Structured-Data Extraction** — Turns images and scanned technical documents into structured data with Gemini vision, with a human reviewing and correcting each extraction.
+
+- Gemini vision model extracts fields from images and technical PDFs into structured records
+- Human-in-the-loop review step confirms or corrects every extraction before it is kept
 
 **Other projects**
 
